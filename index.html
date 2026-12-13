@@ -133,12 +133,28 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
 .get li:last-child{border-bottom:1px solid #d3d1ca}
 .get li::before{content:"";position:absolute;left:0;top:1.28em;width:10px;height:4px;background:var(--flame);border-radius:1px}
 .get .foot{margin-top:40px;color:var(--slate);max-width:36em}
+.get .foot + .foot{margin-top:12px}
+.get .price{margin-top:10px;font-size:1.25rem;font-weight:650;letter-spacing:-0.02em}
+.get .fine{margin-top:14px;font-size:.9375rem;color:var(--slate);max-width:32em}
+
+/* why this works */
+.works .pts{margin:48px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr;gap:32px;max-width:52em}
+.works .pts b{display:block;font-size:1.375rem;font-weight:650;letter-spacing:-0.03em;line-height:1.2}
+.works .pts span{display:block;margin-top:8px;color:var(--slate);max-width:26em}
 
 /* promise */
 .promise{background:var(--mist)}
 .promise .inner{max-width:44em;border-left:6px solid var(--flame);padding-left:24px}
 .promise .big{margin-top:22px;font-size:clamp(1.3rem,2.8vw,1.75rem);line-height:1.4;letter-spacing:-0.02em;font-weight:500}
 .promise .mid{margin-top:24px;font-size:1.1875rem;line-height:1.55;max-width:36em}
+.promise ul{margin:28px 0 0;padding:0;list-style:none;max-width:32em}
+.promise li{position:relative;padding:12px 0 12px 22px;border-top:1px solid #c9c7c0}
+.promise li:last-child{border-bottom:1px solid #c9c7c0}
+.promise li::before{content:"";position:absolute;left:0;top:1.28em;width:10px;height:4px;background:var(--flame);border-radius:1px}
+
+/* about */
+.about{padding-bottom:0}
+.about p{margin-top:22px;max-width:36em;font-size:1.1875rem}
 
 /* why it matters */
 .why{background:var(--mist)}
@@ -193,6 +209,11 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
 .btn-ghost:hover{border-color:var(--paper)}
 .btn-ghost[hidden]{display:none}
 .contact .who{margin-top:44px;color:var(--ink-soft)}
+.sample{margin-top:32px;max-width:36em;display:grid;grid-template-columns:1fr;gap:16px}
+.sample label{display:block;font-size:.9375rem;font-weight:550;color:var(--ink-soft)}
+.sample input{display:block;width:100%;margin-top:6px;font:inherit;color:var(--paper);background:var(--ink-2);border:1.5px solid #4a4d56;border-radius:4px;padding:13px 14px}
+.sample button{justify-self:start}
+button.btn{border:0;font:inherit;font-weight:650;cursor:pointer}
 .foot-bar{background:var(--ink);color:var(--ink-soft);padding:0 0 44px}
 .foot-in{border-top:1px solid var(--ink-line);padding-top:32px;display:flex;flex-direction:column;gap:18px}
 .foot-bar .logo{color:var(--paper)}
@@ -213,6 +234,7 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
   .get .what{min-height:3.2em}
   .why .figs{grid-template-columns:repeat(3,1fr);gap:48px}
   .why .defs{grid-template-columns:1fr 1fr;gap:56px}
+  .works .pts{grid-template-columns:1fr 1fr;gap:44px 56px}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -324,6 +346,18 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
   </div>
 </section>
 
+<section class="works" id="why-this-works">
+  <div class="wrap">
+    <h2>Why this works</h2>
+    <ul class="pts">
+      <li><b>Built for commercial real estate software.</b><span>I know your category, the questions your buyers ask and the companies you're compared with.</span></li>
+      <li><b>Measured, not guessed.</b><span>30 real buyer questions, each run 3 times through OpenAI's search, plus a hands-on check in the ChatGPT app.</span></li>
+      <li><b>Pages written for you, not just a report.</b><span>Full page drafts your team checks and publishes.</span></li>
+      <li><b>Straight about results.</b><span>No one controls AI answers, and anyone who guarantees them is guessing. You get a clear measurement, a plan and the pages to act on it.</span></li>
+    </ul>
+  </div>
+</section>
+
 <section class="how" id="how">
   <div class="wrap">
     <h2>How the audit works</h2>
@@ -338,7 +372,7 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
       <li>
         <span class="n" aria-hidden="true">2</span>
         <h3>Run them on live AI search</h3>
-        <p>Every question goes to OpenAI's search. Each one runs more than once, because answers change from one run to the next.</p>
+        <p>Every question goes to OpenAI's search three times, because answers change from one run to the next. I also check the questions by hand in the ChatGPT app.</p>
         <p class="out"><b>Produces</b>Every answer, saved in full</p>
       </li>
       <li>
@@ -362,8 +396,8 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
       <li>
         <span class="n" aria-hidden="true">6</span>
         <h3>Write the page drafts</h3>
-        <p>Write ready-to-publish page drafts for up to 8 missing questions.</p>
-        <p class="out"><b>Produces</b>Ready-to-publish page drafts and fixes your team can publish.</p>
+        <p>For up to 8 questions where you're missing, I write a full page draft, ready to publish once your team confirms the facts.</p>
+        <p class="out"><b>Produces</b>Page drafts your team checks and publishes</p>
       </li>
     </ol>
   </div>
@@ -371,43 +405,58 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
 
 <section class="get" id="what-you-get">
   <div class="wrap">
-    <h2>What you get in the pilot</h2>
+    <h2>What you get</h2>
     <div class="cols">
       <div>
-        <h3>Baseline report</h3>
-        <p class="what">A PDF of about 4 pages.</p>
+        <h3>AI Visibility Audit</h3>
+        <p class="price">From $750</p>
         <ul>
-          <li>All 30 questions: named or not</li>
-          <li>Who gets named instead of you</li>
+          <li>A baseline report: all 30 questions, whether you're named, and who gets named instead</li>
           <li>Which sites the AI cites: yours, your competitors' and others</li>
-          <li>Where the AI names you, what it gets wrong about you, if anything</li>
-          <li>Where to start, in order</li>
+          <li>The pages the AI cites for your key questions, and what kind of pages they are</li>
+          <li>What the AI gets wrong about you, if it names you</li>
+          <li>A 90-day action plan: what to do first, in order</li>
+          <li>A results sheet you keep</li>
+          <li>A 30-minute walkthrough call</li>
         </ul>
       </div>
       <div>
-        <h3>Action pack</h3>
-        <p class="what">Up to 8 of the questions where you are missing, chosen with you.</p>
+        <h3>Pilot</h3>
+        <p class="price">Price on request</p>
         <ul>
-          <li>For each chosen question, a brief plus a full page draft, ready to publish once you confirm the facts</li>
-          <li>A one-time developer checklist that checks AI search can read and reach your pages: page text readable, nothing blocking OpenAI's search bot, pages indexed in Google and Bing</li>
-          <li>Notes on the outside sites the AI cites</li>
-          <li>Steps to improve your review profiles</li>
-          <li>Outreach drafts, only where a suitable outside site was cited</li>
-          <li>A short note on tracking AI visits in your own analytics, so you can see changes over time.</li>
+          <li>Everything in the audit</li>
+          <li>Up to 8 full page drafts for questions where you're missing, chosen with you</li>
+          <li>Each draft includes something only you can offer: a template, a worked example, your own data or an expert view</li>
+          <li>A developer checklist so AI search can read and reach your pages</li>
+          <li>Notes on the outside sites the AI cites, and steps for your review profiles</li>
         </ul>
+        <p class="fine">The audit fee counts toward the pilot if you start within 60 days.</p>
       </div>
     </div>
-    <p class="foot">Delivered as Word files, or Google Docs if you prefer.</p>
+    <p class="foot"><b>Measure again:</b> after your new pages go live, we rerun the same 30 questions and show you what changed.</p>
+    <p class="foot">Delivered as a PDF report, a results sheet, and drafts as Word files or Google Docs.</p>
   </div>
 </section>
 
-<section class="promise" id="promise">
+<section class="promise" id="how-i-work">
   <div class="wrap">
     <div class="inner">
-      <h2>Why I don't guarantee rankings</h2>
-      <p class="big">Anyone who guarantees AI results is guessing. AI answers change from one run to the next, and nobody controls them.</p>
-      <p class="mid">So I don't promise results. The goal is to get you cited by AI search. What I do is find exactly why you are missing and give you the pages and fixes that give you the best chance.</p>
+      <h2>How I work</h2>
+      <p class="big">No one controls AI answers, and anyone who guarantees them is guessing. What you get from me is a written expectation, never a guarantee: what I'll deliver, what I'll measure, and why.</p>
+      <ul>
+        <li>You keep everything I deliver.</li>
+        <li>No auto-renewal, no lock-in.</li>
+        <li>One client per product niche.</li>
+        <li>No paid placements, no fake community posts, no self-ranking "best of" lists.</li>
+      </ul>
     </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>I built a measurement system that puts your buyers' real questions to AI search, records who gets named and which pages get cited, and turns that into pages your team can publish. I work only with software companies that serve commercial real estate.</p>
   </div>
 </section>
 
@@ -417,11 +466,11 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
     <div class="faq-list">
       <details>
         <summary>Who is this for?</summary>
-        <p>Small and mid-sized software companies that serve commercial real estate.</p>
+        <p>Software companies that serve commercial real estate, from small teams to mid-sized vendors.</p>
       </details>
       <details>
         <summary>What do you need from me?</summary>
-        <p>Your website, your main competitors and the product names you want checked. That is enough to start.</p>
+        <p>Your website, your main competitors and the product names you want checked. That's enough to start.</p>
       </details>
       <details>
         <summary>Do I need a developer?</summary>
@@ -429,11 +478,11 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
       </details>
       <details>
         <summary>Which AI do you check?</summary>
-        <p>OpenAI's search, which answers with live web sources.</p>
+        <p>OpenAI's search, each question 3 times, plus a hands-on check in the ChatGPT app.</p>
       </details>
       <details>
         <summary>Is the sample really free?</summary>
-        <p>Yes. Send your company's name and website, and I will run a free sample and email you what I find.</p>
+        <p>Yes. Send your company's name and website, and I'll run a free sample and email you what I find.</p>
       </details>
     </div>
   </div>
@@ -443,6 +492,17 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
   <div class="wrap">
     <h2>Want to see where you stand?</h2>
     <p class="sub">Send me your company's name and website. I'll run a free sample and email you what I find.</p>
+    <form class="sample" id="sample-form" action="mailto:nadiv@flowstackautomations.com" method="post" enctype="text/plain">
+      <div>
+        <label for="sf-company">Company name</label>
+        <input id="sf-company" name="Company name" type="text" autocomplete="organization" required>
+      </div>
+      <div>
+        <label for="sf-site">Website</label>
+        <input id="sf-site" name="Website" type="text" inputmode="url" autocomplete="url" required>
+      </div>
+      <button class="btn" type="submit">Get my free sample</button>
+    </form>
     <div class="actions">
       <a class="btn" href="mailto:nadiv@flowstackautomations.com?subject=Free%20sample%20check">Email nadiv@flowstackautomations.com</a>
       <button class="btn-ghost" type="button" id="copy-email" data-copy="nadiv@flowstackautomations.com" hidden>Copy address</button>
@@ -466,6 +526,21 @@ section h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-0.04em}
     </div>
   </div>
 </footer>
+
+<script>
+(function () {
+  var f = document.getElementById("sample-form");
+  if (!f) return;
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var company = document.getElementById("sf-company").value.trim();
+    var site = document.getElementById("sf-site").value.trim();
+    var body = "Company name: " + company + "\nWebsite: " + site;
+    window.location.href = "mailto:nadiv@flowstackautomations.com?subject=" +
+      encodeURIComponent("Free sample request") + "&body=" + encodeURIComponent(body);
+  });
+})();
+</script>
 
 <script>
 (function () {
